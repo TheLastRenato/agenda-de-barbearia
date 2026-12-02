@@ -1,4 +1,4 @@
-# Barbearia Norte — Protótipo de Site
+# Agenda de Barbearia
 
 Protótipo comercial de um site para barbearia local (Jundiaí — SP), construído como case de portfólio. Mobile-first, com sistema de agendamento simulado e integração com WhatsApp.
 
